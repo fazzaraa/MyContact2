@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kuromi_purple">#9932CC</color>
+    <color name="kuromi_light_purple">#E0D0F0</color>
+    <color name="kuromi_dark_purple">#5D3FD3</color>
+    <color name="kuromi_pink">#F5A9B8</color>
+    <color name="kuromi_hot_pink">#FF69B4</color>
+
+    <color name="kuromi_black">#1C1B1F</color>
+    <color name="kuromi_grey">#2B2930</color>
+    <color name="kuromi_light_grey">#E6E1E5</color>
+    <color name="kuromi_off_white">#FFFBFF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

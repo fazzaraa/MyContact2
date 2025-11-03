@@ -1,0 +1,22 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.MyContact2" parent="Theme.Material3.Dark.NoActionBar">
+
+        <item name="colorPrimary">@color/kuromi_purple</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorPrimaryContainer">@color/kuromi_light_purple</item>
+        <item name="colorOnPrimaryContainer">@color/black</item>
+
+        <item name="colorSecondary">@color/kuromi_pink</item>
+        <item name="colorOnSecondary">@color/black</item>
+        <item name="colorSecondaryContainer">@color/kuromi_hot_pink</item>
+        <item name="colorOnSecondaryContainer">@color/black</item>
+
+        <item name="android:colorBackground">@color/kuromi_light_purple</item>
+        <item name="colorOnBackground">@color/kuromi_black</item>
+        <item name="colorSurface">@color/kuromi_grey</item>
+        <item name="colorOnSurface">@color/kuromi_light_grey</item>
+
+    </style>
+
+    <style name="Theme.MyContact2" parent="Base.Theme.MyContact2" />
+</resources>
